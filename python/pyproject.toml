@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "us-legal-deadlines"
+version = "0.1.0"
+description = "US legal deadlines computed from a trigger date: security deposits, tort claim notice, data breach notice, insurance claims, mechanics liens, vehicle titles, asbestos notice. Every answer carries its statute citation and source quote."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "CC0-1.0" }
+authors = [{ name = "referencesource.org" }]
+keywords = ["legal-deadlines", "statute-of-limitations", "business-days", "due-date", "compliance", "security-deposit", "tort-claim", "data-breach-notification", "mechanics-lien", "insurance-claims", "us-states", "legaltech", "date-calculator", "federal-holidays"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Legal Industry",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://referencesource.org/"
+"Security deposit deadlines" = "https://referencesource.org/security-deposit-return-deadlines-by-state/"
+"Tort claim notice deadlines" = "https://referencesource.org/government-tort-claim-notice-deadlines-by-state/"
+"Data breach notification clocks" = "https://referencesource.org/data-breach-notification-clocks/"
+"Source and issues" = "https://github.com/joelp22-maker/us-legal-deadlines"
+
+[project.scripts]
+us-legal-deadlines = "us_legal_deadlines.__main__:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+us_legal_deadlines = ["deadlines.json"]

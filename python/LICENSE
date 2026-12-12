@@ -1,0 +1,27 @@
+CC0 1.0 Universal — Public Domain Dedication
+
+The person who associated a work with this deed has dedicated the work to the
+public domain by waiving all of his or her rights to the work worldwide under
+copyright law, including all related and neighboring rights, to the extent
+allowed by law.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission.
+
+Full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+---
+
+This dedication covers the compilation and the code in this package.
+
+The underlying facts are taken from third-party sources, each of which is cited
+by URL in the shipped data alongside the verbatim quote the value was read from:
+
+  * PyTorch's RELEASE.md and .ci/manywheel/build_cuda.sh — BSD-3-Clause
+    (pytorch/pytorch LICENSE)
+  * NVIDIA's CUDA Toolkit release notes and CUDA GPUs page — vendor technical
+    documentation
+
+Facts are not copyrightable. What is reproduced from those sources is a fact
+plus a short attributed quote linking back to it; neither document is
+reproduced.

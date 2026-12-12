@@ -1,0 +1,15 @@
+{
+  "name": "us-legal-deadlines",
+  "version": "0.1.0",
+  "description": "US legal deadlines computed from a trigger date: security deposits, tort claim notice, data breach notice, insurance claims, mechanics liens, vehicle titles, asbestos notice. Every answer carries its statute citation and source quote.",
+  "main": "index.js",
+  "bin": { "us-legal-deadlines": "cli.js" },
+  "files": ["index.js", "cli.js", "deadlines.json", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": { "test": "node test.js" },
+  "keywords": ["legal-deadlines", "statute-of-limitations", "business-days", "due-date", "compliance", "security-deposit", "tort-claim", "data-breach-notification", "mechanics-lien", "insurance-claims", "us-states", "legaltech", "date-calculator", "federal-holidays"],
+  "homepage": "https://referencesource.org/",
+  "repository": { "type": "git", "url": "git+https://github.com/joelp22-maker/us-legal-deadlines.git" },
+  "bugs": { "url": "https://github.com/joelp22-maker/us-legal-deadlines/issues" },
+  "license": "CC0-1.0",
+  "engines": { "node": ">=14" }
+}
