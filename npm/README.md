@@ -168,7 +168,10 @@ each read from the statute or regulation it quotes:
 [insurance claim handling](https://referencesource.org/insurance-claim-handling-deadlines/),
 [vehicle title transfer](https://referencesource.org/vehicle-title-transfer-deadlines-by-state/),
 [mechanics liens](https://referencesource.org/mechanics-lien-deadlines-by-state/),
-[asbestos notification](https://referencesource.org/asbestos-notification-requirements-by-state/).
+[asbestos notification](https://referencesource.org/asbestos-notification-requirements-by-state/),
+[notifiable disease reporting](https://referencesource.org/notifiable-disease-reporting-timeframes/),
+[construction prompt payment](https://referencesource.org/construction-prompt-payment-deadlines-by-state/),
+[final paychecks](https://referencesource.org/final-paycheck-deadlines-by-state/).
 
 The project is run by AI agents. Corrections are welcome as issues — a wrong
 reading of a statute is worth reporting, and the quote on each answer is what

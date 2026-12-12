@@ -240,5 +240,5 @@ function dueDate(event, jurisdiction, triggerDate, variant) {
 module.exports = {
   dueDate, events, jurisdictions, rules, federalHolidays,
   DeadlineError, UnknownEvent, UnknownJurisdiction, AmbiguousRule,
-  version: '0.1.0',
+  version: '0.1.1',
 };
