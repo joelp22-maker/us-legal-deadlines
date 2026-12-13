@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "us-legal-deadlines"
-version = "0.1.1"
+version = "0.1.2"
 description = "US legal deadlines computed from a trigger date: security deposits, tort claim notice, data breach notice, insurance claims, mechanics liens, vehicle titles, asbestos notice. Every answer carries its statute citation and source quote."
 readme = "README.md"
 requires-python = ">=3.8"

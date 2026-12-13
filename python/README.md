@@ -31,14 +31,19 @@ https://referencesource.org/security-deposit-return-deadlines-by-state/arizona/
 held for one, and `--json` prints the whole answer. The exit status is 0 for a
 date, 1 where the statute states none, and 2 for a bad question.
 
+Or ask it without installing anything:
+**[the deadline calculator](https://huggingface.co/spaces/referencesource/legal-deadline-calculator)**
+runs this package's own `index.js` in your browser, over this same
+`deadlines.json`. No server, and nothing typed there leaves the machine.
+
 Arizona's statute gives fourteen days "excluding Saturdays, Sundays or other
 legal holidays", so that answer counts business days and skips Martin Luther
 King Day on 18 January 2027.
 
 ## What it holds
 
-876 rules over 13 events and 52 jurisdictions — the 50 states, the District of
-Columbia, and one federal row in `asbestos-notice`. **573 compute a date. The
+883 rules over 13 events and 52 jurisdictions — the 50 states, the District of
+Columbia, and one federal row in `asbestos-notice`. **580 compute a date. The
 other 303 do not, and say so**: where a statute states its
 deadline in words — "without unreasonable delay", "promptly", "as soon as
 practicable" — no date is returned, `computable` is `false`,
@@ -46,7 +51,7 @@ practicable" — no date is returned, `computable` is `false`,
 
 | event | what is due | jurisdictions | rules | compute a date |
 |---|---|---|---|---|
-| `asbestos-notice` | written notice to the state before asbestos work or demolition | 45 | 45 | 34 |
+| `asbestos-notice` | written notice to the state before asbestos work or demolition | 52 | 52 | 41 |
 | `construction-payment-gc-to-sub` | general contractor must pay the subcontractor | 43 | 43 | 39 |
 | `construction-payment-owner-to-gc` | owner must pay the general contractor on a private project | 43 | 43 | 37 |
 | `data-breach-notice` | notice to affected individuals after a data breach | 39 | 39 | 17 |
