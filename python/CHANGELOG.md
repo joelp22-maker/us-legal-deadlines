@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.1.3 — 16 December 2026
+
+**Ten mechanics-lien rows now quote the sentence that states their deadline.**
+Alaska, Arizona, Colorado, Indiana and Iowa — each for both the prime-contractor
+and the subcontractor recording event — carried a quote about *preliminary
+notice* instead of about recording the lien. The periods themselves (120 days,
+120 days, 4 months, 90 days, 90 days) were right and are unchanged; what was
+wrong was the evidence printed beside them, so a reader checking the citation
+read a sentence that did not state the number. The records were corrected on the
+site and this release picks that up.
+
+Still 883 rules over 13 events and 52 jurisdictions. No change to the arithmetic
+or the interface.
+
+`__version__` in the Python module said `0.1.1` while the package itself was
+0.1.2; it is now in step with the rest.
+
 ## 0.1.2 — 13 December 2026
 
 **Seven more states hold an asbestos-notice rule: Arkansas, the District of
