@@ -1,0 +1,5 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "us-legal-deadlines",
+  "description": "US legal deadlines computed from a trigger date: security deposits, tort claim notice, data breach notice, insurance claims, mechanics liens, vehicle titles, asbestos notice. Every answer carries its statute citation and source quote."
+}
